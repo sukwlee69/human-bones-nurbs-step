@@ -1,0 +1,37 @@
+Human Bones as NURBS STEP Solids
+Copyright (c) 2026 CLD Inc.
+
+This work is licensed under the Creative Commons Attribution-ShareAlike 4.0
+International License (CC BY-SA 4.0).
+
+  Summary:    https://creativecommons.org/licenses/by-sa/4.0/
+  Legal code: https://creativecommons.org/licenses/by-sa/4.0/legalcode
+
+SPDX-License-Identifier: CC-BY-SA-4.0
+
+--------------------------------------------------------------------------
+Source material
+
+1. 203 bones are adapted from BodyParts3D, release 4.0.
+
+   BodyParts3D, © The Database Center for Life Science licensed under CC Attribution 4.0 International
+   https://dbarchive.biosciencedbc.jp/en/bodyparts3d/lic.html
+
+   The source files themselves carry an earlier notice:
+   "BodyParts3D, (c) The Database Center for Life Science licensed under
+   CC Attribution-Share Alike 2.1 Japan".
+
+2. 6 ear ossicles are adapted from OpenEar.
+
+   Sieber D. M., Erfurt P., John S., Ribeiro dos Santos G., Schurzig D.,
+   Sorensen M. S., Lenarz T. (2019). The OpenEar library of 3D models of the
+   human temporal bone based on computed tomography and micro-slicing.
+   https://doi.org/10.5281/zenodo.1473724
+   Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+Changes: the triangle meshes were converted into NURBS solids. The right
+ossicles are mirror images of the left ones.
+
+The files are provided as is, without warranties of any kind.
+For research, education and design practice. Not for diagnosis, treatment or
+surgical use.

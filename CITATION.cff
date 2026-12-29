@@ -1,0 +1,45 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite this dataset and its sources."
+type: dataset
+title: "Human Bones as NURBS STEP Solids"
+version: 1.0.0
+date-released: 2026-12-30
+abstract: "209 individual human bones as closed NURBS solids in STEP format."
+authors:
+  - name: "CLD Inc."
+    alias: "주식회사 씨엘디"
+license: CC-BY-SA-4.0
+# doi: TO BE ADDED
+keywords:
+  - bone
+  - anatomy
+  - CAD
+  - STEP
+  - NURBS
+references:
+  - type: article
+    title: "BodyParts3D: 3D structure database for anatomical concepts"
+    authors:
+      - {family-names: Mitsuhashi, given-names: N}
+      - {family-names: Fujieda, given-names: K}
+      - {family-names: Tamura, given-names: T}
+      - {family-names: Kawamoto, given-names: S}
+      - {family-names: Takagi, given-names: T}
+      - {family-names: Okubo, given-names: K}
+    journal: "Nucleic Acids Research"
+    volume: 37
+    start: D782
+    end: D785
+    year: 2009
+  - type: dataset
+    title: "The OpenEar library of 3D models of the human temporal bone based on computed tomography and micro-slicing"
+    authors:
+      - {family-names: Sieber, given-names: Daniel Manuel}
+      - {family-names: Erfurt, given-names: Peter}
+      - {family-names: John, given-names: Samuel}
+      - {family-names: Ribeiro dos Santos, given-names: Gabriel}
+      - {family-names: Schurzig, given-names: Daniel}
+      - {family-names: Sørensen, given-names: Mads Sølvsten}
+      - {family-names: Lenarz, given-names: Thomas}
+    year: 2019
+    doi: 10.5281/zenodo.1473724

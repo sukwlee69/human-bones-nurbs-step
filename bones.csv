@@ -1,0 +1,210 @@
+﻿file,fj_id,fma_id,name_en,name_ko,solids,faces,max_dist_from_scan_mm,size_x_mm,size_y_mm,size_z_mm,volume_mm3,source
+step/FJ2772_Hyoid_bone.step,FJ2772,FMA52749,Hyoid bone,목뿔뼈,1,11,0.380,37.8,34.5,18.5,1547.0,BodyParts3D
+step/FJ3152_Right_hip_bone.step,FJ3152,FMA16586,Right hip bone,오른쪽 볼기뼈,1,16,0.466,142.6,138.3,205.9,323550.6,BodyParts3D
+step/FJ3154_Tenth_thoracic_vertebra.step,FJ3154,FMA10037,Tenth thoracic vertebra,흉추 10번,1,4,0.444,65.7,76.2,57.2,36753.2,BodyParts3D
+step/FJ3155_Eleventh_thoracic_vertebra.step,FJ3155,FMA10059,Eleventh thoracic vertebra,흉추 11번,1,4,0.448,52.4,79.4,53.2,37840.2,BodyParts3D
+step/FJ3156_Twelfth_thoracic_vertebra.step,FJ3156,FMA10081,Twelfth thoracic vertebra,흉추 12번,1,4,0.466,43.3,78.8,51.2,38895.6,BodyParts3D
+step/FJ3157_First_lumbar_vertebra.step,FJ3157,FMA13072,First lumbar vertebra,요추 1번,1,4,0.448,70.2,79.9,56.8,41681.2,BodyParts3D
+step/FJ3158_First_thoracic_vertebra.step,FJ3158,FMA9165,First thoracic vertebra,흉추 1번,1,4,0.454,73.5,70.0,29.5,15506.4,BodyParts3D
+step/FJ3159_Second_lumbar_vertebra.step,FJ3159,FMA13073,Second lumbar vertebra,요추 2번,1,4,0.447,79.9,80.4,47.2,44277.9,BodyParts3D
+step/FJ3160_Second_thoracic_vertebra.step,FJ3160,FMA9187,Second thoracic vertebra,흉추 2번,1,4,0.455,70.6,70.5,33.5,17944.4,BodyParts3D
+step/FJ3161_Third_cervical_vertebra.step,FJ3161,FMA12521,Third cervical vertebra,경추 3번,1,12,0.456,58.6,50.0,28.5,9699.8,BodyParts3D
+step/FJ3162_Third_lumbar_vertebra.step,FJ3162,FMA13074,Third lumbar vertebra,요추 3번,1,4,0.460,79.3,85.9,41.7,47915.9,BodyParts3D
+step/FJ3163_Third_thoracic_vertebra.step,FJ3163,FMA9209,Third thoracic vertebra,흉추 3번,1,4,0.453,64.5,75.2,39.7,18996.0,BodyParts3D
+step/FJ3164_Fourth_cervical_vertebra.step,FJ3164,FMA12522,Fourth cervical vertebra,경추 4번,1,12,0.461,54.0,48.3,27.2,8633.4,BodyParts3D
+step/FJ3165_Fourth_lumbar_vertebra.step,FJ3165,FMA13075,Fourth lumbar vertebra,요추 4번,1,4,0.443,84.2,84.0,44.3,46909.9,BodyParts3D
+step/FJ3166_Fourth_thoracic_vertebra.step,FJ3166,FMA9248,Fourth thoracic vertebra,흉추 4번,1,4,0.443,69.4,69.2,43.7,19430.9,BodyParts3D
+step/FJ3167_Fifth_cervical_vertebra.step,FJ3167,FMA12523,Fifth cervical vertebra,경추 5번,1,12,0.447,57.9,54.7,24.0,10029.4,BodyParts3D
+step/FJ3168_Fifth_lumbar_vertebra.step,FJ3168,FMA13076,Fifth lumbar vertebra,요추 5번,1,4,0.460,100.4,80.7,50.1,52723.9,BodyParts3D
+step/FJ3169_Fifth_thoracic_vertebra.step,FJ3169,FMA9922,Fifth thoracic vertebra,흉추 5번,1,4,0.448,70.5,65.9,57.4,22141.1,BodyParts3D
+step/FJ3170_Sixth_cervical_vertebra.step,FJ3170,FMA12524,Sixth cervical vertebra,경추 6번,1,12,0.441,61.1,62.2,23.3,10493.5,BodyParts3D
+step/FJ3171_Sixth_thoracic_vertebra.step,FJ3171,FMA9945,Sixth thoracic vertebra,흉추 6번,1,4,0.454,71.3,63.7,59.4,24102.5,BodyParts3D
+step/FJ3172_Seventh_cervical_vertebra.step,FJ3172,FMA12525,Seventh cervical vertebra,경추 7번,1,12,0.447,64.9,68.7,26.9,13045.4,BodyParts3D
+step/FJ3173_Seventh_thoracic_vertebra.step,FJ3173,FMA9968,Seventh thoracic vertebra,흉추 7번,1,4,0.457,73.0,66.0,62.2,28359.4,BodyParts3D
+step/FJ3174_Eighth_thoracic_vertebra.step,FJ3174,FMA9991,Eighth thoracic vertebra,흉추 8번,1,4,0.496,65.5,70.6,59.0,28421.2,BodyParts3D
+step/FJ3175_Ninth_thoracic_vertebra.step,FJ3175,FMA10014,Ninth thoracic vertebra,흉추 9번,1,4,0.462,66.9,71.3,58.0,32500.8,BodyParts3D
+step/FJ3176_Atlas.step,FJ3176,FMA12519,Atlas,고리뼈(경추 1번),1,12,0.460,81.6,46.5,18.7,10424.1,BodyParts3D
+step/FJ3177_Axis.step,FJ3177,FMA12520,Axis,중쇠뼈(경추 2번),1,12,0.444,50.7,49.8,45.1,12309.6,BodyParts3D
+step/FJ3179_Distal_phalanx_of_left_second_toe.step,FJ3179,FMA32653,Distal phalanx of left second toe,왼쪽 발가락 끝마디 마디뼈 2번,1,4,0.441,10.8,13.0,6.9,309.5,BodyParts3D
+step/FJ3180_Distal_phalanx_of_left_third_toe.step,FJ3180,FMA32655,Distal phalanx of left third toe,왼쪽 발가락 끝마디 마디뼈 3번,1,4,0.457,8.9,11.2,5.7,195.0,BodyParts3D
+step/FJ3181_Distal_phalanx_of_left_fourth_toe.step,FJ3181,FMA32657,Distal phalanx of left fourth toe,왼쪽 발가락 끝마디 마디뼈 4번,1,5,0.440,8.8,10.8,7.0,216.9,BodyParts3D
+step/FJ3182_Distal_phalanx_of_left_big_toe.step,FJ3182,FMA32651,Distal phalanx of left big toe,왼쪽 엄지발가락 끝마디 마디뼈,1,4,0.442,21.9,25.3,11.6,1822.0,BodyParts3D
+step/FJ3183_Distal_phalanx_of_left_index_finger.step,FJ3183,FMA23953,Distal phalanx of left index finger,왼쪽 둘째손가락 끝마디 마디뼈,1,4,0.437,10.0,16.5,13.5,388.8,BodyParts3D
+step/FJ3184_Distal_phalanx_of_left_little_finger.step,FJ3184,FMA23959,Distal phalanx of left little finger,왼쪽 새끼손가락 끝마디 마디뼈,1,4,0.460,7.9,13.4,12.3,234.8,BodyParts3D
+step/FJ3185_Distal_phalanx_of_left_little_toe.step,FJ3185,FMA32659,Distal phalanx of left little toe,왼쪽 새끼발가락 끝마디 마디뼈,1,4,0.347,7.9,10.3,5.2,142.5,BodyParts3D
+step/FJ3186_Distal_phalanx_of_left_middle_finger.step,FJ3186,FMA23955,Distal phalanx of left middle finger,왼쪽 가운데손가락 끝마디 마디뼈,1,4,0.448,9.4,16.8,12.8,373.2,BodyParts3D
+step/FJ3187_Distal_phalanx_of_left_ring_finger.step,FJ3187,FMA23957,Distal phalanx of left ring finger,왼쪽 넷째손가락 끝마디 마디뼈,1,4,0.440,8.2,15.4,9.0,239.7,BodyParts3D
+step/FJ3188_Distal_phalanx_of_left_thumb.step,FJ3188,FMA23951,Distal phalanx of left thumb,왼쪽 엄지 끝마디 마디뼈,1,4,0.441,13.1,15.6,22.7,753.9,BodyParts3D
+step/FJ3189_Distal_phalanx_of_right_second_toe.step,FJ3189,FMA32652,Distal phalanx of right second toe,오른쪽 발가락 끝마디 마디뼈 2번,1,4,0.443,10.6,12.9,7.0,305.0,BodyParts3D
+step/FJ3190_Distal_phalanx_of_right_third_toe.step,FJ3190,FMA32654,Distal phalanx of right third toe,오른쪽 발가락 끝마디 마디뼈 3번,1,4,0.421,8.7,11.1,5.7,196.5,BodyParts3D
+step/FJ3191_Distal_phalanx_of_right_fourth_toe.step,FJ3191,FMA32656,Distal phalanx of right fourth toe,오른쪽 발가락 끝마디 마디뼈 4번,1,4,0.441,8.7,11.1,7.1,223.1,BodyParts3D
+step/FJ3192_Distal_phalanx_of_right_big_toe.step,FJ3192,FMA32650,Distal phalanx of right big toe,오른쪽 엄지발가락 끝마디 마디뼈,1,4,0.447,22.1,25.1,11.1,1804.0,BodyParts3D
+step/FJ3193_Distal_phalanx_of_right_index_finger.step,FJ3193,FMA24460,Distal phalanx of right index finger,오른쪽 둘째손가락 끝마디 마디뼈,1,4,0.442,9.6,16.5,13.4,388.7,BodyParts3D
+step/FJ3194_Distal_phalanx_of_right_little_finger.step,FJ3194,FMA24463,Distal phalanx of right little finger,오른쪽 새끼손가락 끝마디 마디뼈,1,4,0.460,7.7,13.3,12.2,231.1,BodyParts3D
+step/FJ3195_Distal_phalanx_of_right_little_toe.step,FJ3195,FMA32658,Distal phalanx of right little toe,오른쪽 새끼발가락 끝마디 마디뼈,1,4,0.460,7.8,10.3,5.1,139.4,BodyParts3D
+step/FJ3196_Distal_phalanx_of_right_middle_finger.step,FJ3196,FMA24461,Distal phalanx of right middle finger,오른쪽 가운데손가락 끝마디 마디뼈,1,4,0.444,9.1,16.9,12.9,381.5,BodyParts3D
+step/FJ3197_Distal_phalanx_of_right_ring_finger.step,FJ3197,FMA24462,Distal phalanx of right ring finger,오른쪽 넷째손가락 끝마디 마디뼈,1,4,0.461,7.9,15.3,9.0,234.4,BodyParts3D
+step/FJ3198_Distal_phalanx_of_right_thumb.step,FJ3198,FMA24459,Distal phalanx of right thumb,오른쪽 엄지 끝마디 마디뼈,1,4,0.374,13.8,15.8,22.9,779.6,BodyParts3D
+step/FJ3199_Ethmoid.step,FJ3199,FMA52740,Ethmoid,벌집뼈,1,40,0.445,41.5,47.3,35.1,16599.2,BodyParts3D
+step/FJ3200_Frontal_bone.step,FJ3200,FMA52734,Frontal bone,이마뼈,1,13,0.469,125.5,70.6,109.2,95579.4,BodyParts3D
+step/FJ3225_Left_tenth_rib.step,FJ3225,FMA8472,Left tenth rib,왼쪽 갈비뼈 10번,1,6,0.466,107.2,106.0,135.4,17179.1,BodyParts3D
+step/FJ3226_Left_eleventh_rib.step,FJ3226,FMA8532,Left eleventh rib,왼쪽 갈비뼈 11번,1,6,0.472,93.3,77.8,113.3,11198.0,BodyParts3D
+step/FJ3227_Left_twelfth_rib.step,FJ3227,FMA8534,Left twelfth rib,왼쪽 갈비뼈 12번,1,6,0.466,68.4,37.8,77.4,6402.8,BodyParts3D
+step/FJ3228_Left_first_rib.step,FJ3228,FMA7987,Left first rib,왼쪽 갈비뼈 1번,1,6,0.499,54.4,65.8,59.6,6106.0,BodyParts3D
+step/FJ3229_Left_second_rib.step,FJ3229,FMA8012,Left second rib,왼쪽 갈비뼈 2번,1,6,0.482,81.7,115.6,84.9,14337.0,BodyParts3D
+step/FJ3230_Left_third_rib.step,FJ3230,FMA8039,Left third rib,왼쪽 갈비뼈 3번,1,6,0.482,95.0,142.2,92.1,17771.7,BodyParts3D
+step/FJ3231_Left_fourth_rib.step,FJ3231,FMA8148,Left fourth rib,왼쪽 갈비뼈 4번,1,6,0.473,103.4,168.7,103.7,24694.0,BodyParts3D
+step/FJ3232_Left_fifth_rib.step,FJ3232,FMA8093,Left fifth rib,왼쪽 갈비뼈 5번,1,6,0.468,112.0,184.6,118.6,29774.3,BodyParts3D
+step/FJ3233_Left_sixth_rib.step,FJ3233,FMA8202,Left sixth rib,왼쪽 갈비뼈 6번,1,6,0.473,120.8,189.7,128.3,31149.6,BodyParts3D
+step/FJ3234_Left_seventh_rib.step,FJ3234,FMA8256,Left seventh rib,왼쪽 갈비뼈 7번,1,6,0.478,122.9,175.5,134.4,31671.5,BodyParts3D
+step/FJ3235_Left_eighth_rib.step,FJ3235,FMA8310,Left eighth rib,왼쪽 갈비뼈 8번,1,6,0.485,119.2,157.7,136.5,24067.5,BodyParts3D
+step/FJ3236_Left_ninth_rib.step,FJ3236,FMA8391,Left ninth rib,왼쪽 갈비뼈 9번,1,6,0.471,113.1,127.7,134.6,21125.1,BodyParts3D
+step/FJ3237_Left_clavicle.step,FJ3237,FMA13323,Left clavicle,왼쪽 빗장뼈,1,6,0.463,135.2,92.7,46.3,27446.7,BodyParts3D
+step/FJ3240_Left_first_metacarpal_bone.step,FJ3240,FMA24465,Left first metacarpal bone,왼쪽 손허리뼈 1번,1,4,0.477,36.8,30.4,36.8,4523.0,BodyParts3D
+step/FJ3241_Left_first_metatarsal_bone.step,FJ3241,FMA24508,Left first metatarsal bone,왼쪽 발허리뼈 1번,1,4,0.440,29.3,62.2,42.6,13683.7,BodyParts3D
+step/FJ3243_Left_second_metacarpal_bone.step,FJ3243,FMA24467,Left second metacarpal bone,왼쪽 손허리뼈 2번,1,4,0.443,30.2,25.3,67.9,6088.6,BodyParts3D
+step/FJ3244_Left_second_metatarsal_bone.step,FJ3244,FMA24510,Left second metatarsal bone,왼쪽 발허리뼈 2번,1,4,0.485,30.0,65.1,47.8,5974.2,BodyParts3D
+step/FJ3246_Left_third_metacarpal_bone.step,FJ3246,FMA24469,Left third metacarpal bone,왼쪽 손허리뼈 3번,1,4,0.485,19.5,30.6,64.7,5991.9,BodyParts3D
+step/FJ3247_Left_third_metatarsal_bone.step,FJ3247,FMA24512,Left third metatarsal bone,왼쪽 발허리뼈 3번,1,4,0.481,34.5,62.4,42.6,5835.6,BodyParts3D
+step/FJ3249_Left_fourth_metacarpal_bone.step,FJ3249,FMA24471,Left fourth metacarpal bone,왼쪽 손허리뼈 4번,1,4,0.448,12.3,26.1,60.3,3877.7,BodyParts3D
+step/FJ3250_Left_fourth_metatarsal_bone.step,FJ3250,FMA24514,Left fourth metatarsal bone,왼쪽 발허리뼈 4번,1,4,0.443,40.0,61.8,35.0,5553.2,BodyParts3D
+step/FJ3252_Left_fifth_metacarpal_bone.step,FJ3252,FMA24473,Left fifth metacarpal bone,왼쪽 손허리뼈 5번,1,4,0.289,20.1,23.9,54.6,3537.3,BodyParts3D
+step/FJ3253_Left_fifth_metatarsal_bone.step,FJ3253,FMA24516,Left fifth metatarsal bone,왼쪽 발허리뼈 5번,1,4,0.318,45.6,65.8,30.0,7815.6,BodyParts3D
+step/FJ3256_Left_calcaneus.step,FJ3256,FMA24498,Left calcaneus,왼쪽 발꿈치뼈,1,6,0.464,55.3,69.4,49.3,54065.8,BodyParts3D
+step/FJ3257_Left_capitate.step,FJ3257,FMA24447,Left capitate,왼쪽 알머리뼈,1,6,0.453,15.4,16.5,22.2,2436.5,BodyParts3D
+step/FJ3258_Left_cuboid_bone.step,FJ3258,FMA24529,Left cuboid bone,왼쪽 입방뼈,1,6,0.461,32.6,32.8,29.5,11794.6,BodyParts3D
+step/FJ3259_Left_femur.step,FJ3259,FMA24475,Left femur,왼쪽 넙다리뼈,1,6,0.443,118.6,63.0,466.5,505601.5,BodyParts3D
+step/FJ3260_Left_fibula.step,FJ3260,FMA24481,Left fibula,왼쪽 종아리뼈,1,4,0.466,35.2,29.3,383.8,56244.8,BodyParts3D
+step/FJ3261_Left_hamate.step,FJ3261,FMA24449,Left hamate,왼쪽 갈고리뼈,1,4,0.492,14.9,23.0,18.8,1878.2,BodyParts3D
+step/FJ3262_Left_humerus.step,FJ3262,FMA23131,Left humerus,왼쪽 위팔뼈,1,4,0.485,100.3,49.2,307.4,155765.7,BodyParts3D
+step/FJ3263_Left_inferior_nasal_concha.step,FJ3263,FMA54738,Left inferior nasal concha,왼쪽 아래코선반,1,6,0.383,11.5,35.5,15.2,1059.6,BodyParts3D
+step/FJ3264_Left_intermediate_cuneiform_bone.step,FJ3264,FMA24524,Left intermediate cuneiform bone,왼쪽 중간 쐐기뼈,1,6,0.469,19.3,20.0,22.6,2884.1,BodyParts3D
+step/FJ3265_Left_lacrimal_bone.step,FJ3265,FMA53646,Left lacrimal bone,왼쪽 눈물뼈,1,4,0.455,10.5,13.4,28.6,1157.4,BodyParts3D
+step/FJ3266_Sesamoid_bone_of_left_foot_1.step,FJ3266,FMA45098,Sesamoid bone of left foot 1,왼쪽 발 종자뼈 1,1,4,0.299,6.8,9.2,6.2,153.8,BodyParts3D
+step/FJ3267_Left_lateral_cuneiform_bone.step,FJ3267,FMA24526,Left lateral cuneiform bone,왼쪽 가쪽 쐐기뼈,1,6,0.469,25.0,24.2,25.6,4739.2,BodyParts3D
+step/FJ3268_Left_lunate.step,FJ3268,FMA24438,Left lunate,왼쪽 반달뼈,1,6,0.463,15.8,17.1,12.1,1291.1,BodyParts3D
+step/FJ3269_Left_maxilla.step,FJ3269,FMA53650,Left maxilla,왼쪽 위턱뼈,1,14,0.478,48.8,55.6,69.4,24889.7,BodyParts3D
+step/FJ3270_Sesamoid_bone_of_left_foot_2.step,FJ3270,FMA45098,Sesamoid bone of left foot 2,왼쪽 발 종자뼈 2,1,6,0.464,8.2,12.6,7.5,375.2,BodyParts3D
+step/FJ3271_Left_medial_cuneiform_bone.step,FJ3271,FMA24522,Left medial cuneiform bone,왼쪽 안쪽 쐐기뼈,1,6,0.467,28.4,28.5,31.1,8353.9,BodyParts3D
+step/FJ3272_Left_nasal_bone.step,FJ3272,FMA53648,Left nasal bone,왼쪽 코뼈,1,4,0.454,10.1,20.1,31.8,919.6,BodyParts3D
+step/FJ3273_Left_palatine_bone.step,FJ3273,FMA53656,Left palatine bone,왼쪽 입천장뼈,1,10,0.440,29.6,47.0,43.1,4758.0,BodyParts3D
+step/FJ3274_Left_parietal_bone.step,FJ3274,FMA52789,Left parietal bone,왼쪽 마루뼈,1,10,0.474,82.8,146.6,118.6,79903.4,BodyParts3D
+step/FJ3275_Left_patella.step,FJ3275,FMA24487,Left patella,왼쪽 무릎뼈,1,6,0.463,41.1,21.5,38.6,11971.4,BodyParts3D
+step/FJ3276_Left_pisiform.step,FJ3276,FMA24442,Left pisiform,왼쪽 콩알뼈,1,6,0.465,8.3,10.3,11.1,486.5,BodyParts3D
+step/FJ3277_Left_radius.step,FJ3277,FMA23465,Left radius,왼쪽 노뼈,1,4,0.489,59.7,65.7,228.4,42997.7,BodyParts3D
+step/FJ3278_Left_scaphoid.step,FJ3278,FMA24436,Left scaphoid,왼쪽 손배뼈,1,6,0.463,23.3,15.5,15.3,1754.2,BodyParts3D
+step/FJ3279_Left_scapula.step,FJ3279,FMA13396,Left scapula,왼쪽 어깨뼈,1,14,0.472,109.4,107.5,166.0,73467.8,BodyParts3D
+step/FJ3280_Left_talus.step,FJ3280,FMA24483,Left talus,왼쪽 목말뼈,1,6,0.493,40.3,56.5,33.9,29693.4,BodyParts3D
+step/FJ3281_Left_temporal_bone.step,FJ3281,FMA52739,Left temporal bone,왼쪽 관자뼈,1,10,0.461,61.1,98.5,75.8,37355.3,BodyParts3D
+step/FJ3282_Left_tibia.step,FJ3282,FMA24478,Left tibia,왼쪽 정강뼈,1,6,0.466,74.6,63.1,379.3,302202.9,BodyParts3D
+step/FJ3283_Left_trapezium.step,FJ3283,FMA24444,Left trapezium,왼쪽 큰마름뼈,1,6,0.457,16.2,16.5,19.6,1602.7,BodyParts3D
+step/FJ3284_Left_trapezoid.step,FJ3284,FMA24445,Left trapezoid,왼쪽 작은마름뼈,1,6,0.467,10.9,14.7,12.3,790.0,BodyParts3D
+step/FJ3285_Left_triquetral.step,FJ3285,FMA24440,Left triquetral,왼쪽 세모뼈,1,6,0.469,10.4,15.8,13.3,1088.0,BodyParts3D
+step/FJ3286_Left_ulna.step,FJ3286,FMA23468,Left ulna,왼쪽 자뼈,1,4,0.468,49.9,78.4,247.3,38010.1,BodyParts3D
+step/FJ3287_Left_zygomatic_bone.step,FJ3287,FMA52893,Left zygomatic bone,왼쪽 광대뼈,1,4,0.456,31.1,39.5,55.6,5827.8,BodyParts3D
+step/FJ3288_Left_hip_bone.step,FJ3288,FMA16587,Left hip bone,왼쪽 볼기뼈,1,16,0.457,142.4,138.2,206.2,322087.3,BodyParts3D
+step/FJ3289_Mandible.step,FJ3289,FMA52748,Mandible,아래턱뼈,1,6,0.469,106.5,83.7,84.3,52965.4,BodyParts3D
+step/FJ3290_FJ3178_FJ3153_Sternum.step,FJ3290 FJ3178 FJ3153,FMA7485,Sternum,복장뼈,3,30,0.496,55.0,83.2,161.0,95208.1,BodyParts3D
+step/FJ3291_Middle_phalanx_of_left_ring_finger.step,FJ3291,FMA23942,Middle phalanx of left ring finger,왼쪽 넷째손가락 중간마디 마디뼈,1,4,0.455,11.5,23.6,23.5,1036.4,BodyParts3D
+step/FJ3292_Middle_phalanx_of_right_ring_finger.step,FJ3292,FMA24457,Middle phalanx of right ring finger,오른쪽 넷째손가락 중간마디 마디뼈,1,4,0.451,11.3,23.7,23.7,1067.8,BodyParts3D
+step/FJ3293_Middle_phalanx_of_left_second_toe.step,FJ3293,FMA32643,Middle phalanx of left second toe,왼쪽 발가락 중간마디 마디뼈 2번,1,4,0.441,13.7,16.7,8.3,478.5,BodyParts3D
+step/FJ3294_Middle_phalanx_of_left_third_toe.step,FJ3294,FMA32645,Middle phalanx of left third toe,왼쪽 발가락 중간마디 마디뼈 3번,1,4,0.444,12.6,16.5,7.9,418.9,BodyParts3D
+step/FJ3295_Middle_phalanx_of_left_fourth_toe.step,FJ3295,FMA32647,Middle phalanx of left fourth toe,왼쪽 발가락 중간마디 마디뼈 4번,1,4,0.467,11.8,13.4,7.7,359.9,BodyParts3D
+step/FJ3296_Middle_phalanx_of_left_index_finger.step,FJ3296,FMA23938,Middle phalanx of left index finger,왼쪽 둘째손가락 중간마디 마디뼈,1,4,0.440,14.8,20.8,20.1,858.2,BodyParts3D
+step/FJ3297_Middle_phalanx_of_left_little_finger.step,FJ3297,FMA23944,Middle phalanx of left little finger,왼쪽 새끼손가락 중간마디 마디뼈,1,4,0.442,11.4,16.5,19.4,600.3,BodyParts3D
+step/FJ3298_Middle_phalanx_of_left_little_toe.step,FJ3298,FMA230988,Middle phalanx of left little toe,왼쪽 새끼발가락 중간마디 마디뼈,1,4,0.399,8.2,7.2,6.2,176.3,BodyParts3D
+step/FJ3299_Middle_phalanx_of_left_middle_finger.step,FJ3299,FMA23940,Middle phalanx of left middle finger,왼쪽 가운데손가락 중간마디 마디뼈,1,4,0.446,13.9,22.9,24.9,1191.5,BodyParts3D
+step/FJ3300_Middle_phalanx_of_right_second_toe.step,FJ3300,FMA32642,Middle phalanx of right second toe,오른쪽 발가락 중간마디 마디뼈 2번,1,4,0.441,13.7,16.7,8.6,519.7,BodyParts3D
+step/FJ3301_Middle_phalanx_of_right_third_toe.step,FJ3301,FMA32644,Middle phalanx of right third toe,오른쪽 발가락 중간마디 마디뼈 3번,1,4,0.440,12.5,16.7,8.0,426.6,BodyParts3D
+step/FJ3302_Middle_phalanx_of_right_fourth_toe.step,FJ3302,FMA32646,Middle phalanx of right fourth toe,오른쪽 발가락 중간마디 마디뼈 4번,1,4,0.441,11.8,13.3,8.1,369.5,BodyParts3D
+step/FJ3303_Middle_phalanx_of_right_index_finger.step,FJ3303,FMA24455,Middle phalanx of right index finger,오른쪽 둘째손가락 중간마디 마디뼈,1,4,0.442,14.7,20.5,20.0,870.8,BodyParts3D
+step/FJ3304_Middle_phalanx_of_right_little_finger.step,FJ3304,FMA24458,Middle phalanx of right little finger,오른쪽 새끼손가락 중간마디 마디뼈,1,4,0.460,11.6,16.9,19.5,627.9,BodyParts3D
+step/FJ3305_Middle_phalanx_of_right_little_toe.step,FJ3305,FMA230986,Middle phalanx of right little toe,오른쪽 새끼발가락 중간마디 마디뼈,1,4,0.449,8.3,7.2,6.3,180.7,BodyParts3D
+step/FJ3306_Middle_phalanx_of_right_middle_finger.step,FJ3306,FMA24456,Middle phalanx of right middle finger,오른쪽 가운데손가락 중간마디 마디뼈,1,4,0.440,13.8,23.3,24.9,1239.3,BodyParts3D
+step/FJ3307_Navicular_bone_of_left_foot.step,FJ3307,FMA24501,Navicular bone of left foot,왼쪽 발배뼈,1,6,0.466,38.1,26.0,24.5,7908.9,BodyParts3D
+step/FJ3308_Navicular_bone_of_right_foot.step,FJ3308,FMA24500,Navicular bone of right foot,오른쪽 발배뼈,1,6,0.475,38.0,25.9,24.3,7862.4,BodyParts3D
+step/FJ3309_Occipital_bone.step,FJ3309,FMA52735,Occipital bone,뒤통수뼈,1,9,0.450,122.7,118.9,106.6,85634.3,BodyParts3D
+step/FJ3310_Proximal_phalanx_of_right_big_toe.step,FJ3310,FMA43253,Proximal phalanx of right big toe,오른쪽 엄지발가락 첫마디 마디뼈,1,4,0.456,30.3,32.8,16.9,4320.7,BodyParts3D
+step/FJ3311_Proximal_phalanx_of_left_third_toe.step,FJ3311,FMA32637,Proximal phalanx of left third toe,왼쪽 발가락 첫마디 마디뼈 3번,1,4,0.464,20.2,27.6,11.6,1029.8,BodyParts3D
+step/FJ3312_Proximal_phalanx_of_left_fourth_toe.step,FJ3312,FMA32639,Proximal phalanx of left fourth toe,왼쪽 발가락 첫마디 마디뼈 4번,1,4,0.441,21.5,23.4,12.9,900.0,BodyParts3D
+step/FJ3313_Proximal_phalanx_of_left_index_finger.step,FJ3313,FMA71915,Proximal phalanx of left index finger,왼쪽 둘째손가락 첫마디 마디뼈,1,4,0.450,22.6,22.7,37.2,2611.2,BodyParts3D
+step/FJ3314_Proximal_phalanx_of_left_little_finger.step,FJ3314,FMA66791,Proximal phalanx of left little finger,왼쪽 새끼손가락 첫마디 마디뼈,1,4,0.441,14.6,20.6,32.1,1594.9,BodyParts3D
+step/FJ3315_Proximal_phalanx_of_left_little_toe.step,FJ3315,FMA32641,Proximal phalanx of left little toe,왼쪽 새끼발가락 첫마디 마디뼈,1,4,0.470,21.5,24.8,9.5,1006.0,BodyParts3D
+step/FJ3316_Proximal_phalanx_of_left_middle_finger.step,FJ3316,FMA71908,Proximal phalanx of left middle finger,왼쪽 가운데손가락 첫마디 마디뼈,1,4,0.444,18.5,28.9,40.6,3173.3,BodyParts3D
+step/FJ3317_Proximal_phalanx_of_left_ring_finger.step,FJ3317,FMA71916,Proximal phalanx of left ring finger,왼쪽 넷째손가락 첫마디 마디뼈,1,4,0.469,13.8,26.4,38.9,2478.6,BodyParts3D
+step/FJ3318_Proximal_phalanx_of_left_thumb.step,FJ3318,FMA65470,Proximal phalanx of left thumb,왼쪽 엄지 첫마디 마디뼈,1,4,0.454,19.8,21.7,31.2,1836.4,BodyParts3D
+step/FJ3319_Proximal_phalanx_of_right_second_toe.step,FJ3319,FMA32634,Proximal phalanx of right second toe,오른쪽 발가락 첫마디 마디뼈 2번,1,4,0.398,22.0,27.8,12.0,1209.0,BodyParts3D
+step/FJ3320_Proximal_phalanx_of_right_third_toe.step,FJ3320,FMA32636,Proximal phalanx of right third toe,오른쪽 발가락 첫마디 마디뼈 3번,1,4,0.442,20.4,28.1,11.3,1023.3,BodyParts3D
+step/FJ3321_Proximal_phalanx_of_right_fourth_toe.step,FJ3321,FMA32638,Proximal phalanx of right fourth toe,오른쪽 발가락 첫마디 마디뼈 4번,1,4,0.445,21.5,23.6,12.9,937.3,BodyParts3D
+step/FJ3322_Proximal_phalanx_of_right_index_finger.step,FJ3322,FMA24451,Proximal phalanx of right index finger,오른쪽 둘째손가락 첫마디 마디뼈,1,4,0.441,23.1,22.6,37.4,2585.4,BodyParts3D
+step/FJ3323_Proximal_phalanx_of_right_little_finger.step,FJ3323,FMA24454,Proximal phalanx of right little finger,오른쪽 새끼손가락 첫마디 마디뼈,1,4,0.465,14.6,20.7,32.4,1596.8,BodyParts3D
+step/FJ3324_Proximal_phalanx_of_right_little_toe.step,FJ3324,FMA32640,Proximal phalanx of right little toe,오른쪽 새끼발가락 첫마디 마디뼈,1,4,0.443,21.8,24.9,9.5,1018.3,BodyParts3D
+step/FJ3325_Proximal_phalanx_of_right_middle_finger.step,FJ3325,FMA24452,Proximal phalanx of right middle finger,오른쪽 가운데손가락 첫마디 마디뼈,1,4,0.461,18.9,29.0,40.6,3175.9,BodyParts3D
+step/FJ3326_Proximal_phalanx_of_right_ring_finger.step,FJ3326,FMA24453,Proximal phalanx of right ring finger,오른쪽 넷째손가락 첫마디 마디뼈,1,4,0.445,13.6,26.2,38.8,2417.2,BodyParts3D
+step/FJ3327_Proximal_phalanx_of_right_thumb.step,FJ3327,FMA24450,Proximal phalanx of right thumb,오른쪽 엄지 첫마디 마디뼈,1,4,0.441,19.8,21.7,31.6,1951.6,BodyParts3D
+step/FJ3328_Proximal_phalanx_of_left_second_toe.step,FJ3328,FMA32635,Proximal phalanx of left second toe,왼쪽 발가락 첫마디 마디뼈 2번,1,4,0.442,21.8,27.8,12.1,1226.5,BodyParts3D
+step/FJ3329_Proximal_phalanx_of_left_big_toe.step,FJ3329,FMA43254,Proximal phalanx of left big toe,왼쪽 엄지발가락 첫마디 마디뼈,1,4,0.456,30.1,33.0,16.8,4286.8,BodyParts3D
+step/FJ3330_Right_tenth_rib.step,FJ3330,FMA8445,Right tenth rib,오른쪽 갈비뼈 10번,1,6,0.480,107.0,105.9,135.5,16919.6,BodyParts3D
+step/FJ3331_Right_eleventh_rib.step,FJ3331,FMA8531,Right eleventh rib,오른쪽 갈비뼈 11번,1,6,0.465,93.3,77.9,113.3,11225.6,BodyParts3D
+step/FJ3332_Right_twelfth_rib.step,FJ3332,FMA8533,Right twelfth rib,오른쪽 갈비뼈 12번,1,6,0.473,68.5,37.8,77.4,6400.1,BodyParts3D
+step/FJ3334_Right_first_rib.step,FJ3334,FMA7857,Right first rib,오른쪽 갈비뼈 1번,1,6,0.482,54.8,65.8,59.6,6126.1,BodyParts3D
+step/FJ3336_Right_second_rib.step,FJ3336,FMA7882,Right second rib,오른쪽 갈비뼈 2번,1,6,0.478,81.5,115.7,85.1,14313.8,BodyParts3D
+step/FJ3338_Right_third_rib.step,FJ3338,FMA7909,Right third rib,오른쪽 갈비뼈 3번,1,6,0.460,94.7,142.1,92.0,17914.7,BodyParts3D
+step/FJ3340_Right_fourth_rib.step,FJ3340,FMA7957,Right fourth rib,오른쪽 갈비뼈 4번,1,6,0.467,102.8,168.7,103.7,24642.1,BodyParts3D
+step/FJ3342_Right_fifth_rib.step,FJ3342,FMA8066,Right fifth rib,오른쪽 갈비뼈 5번,1,6,0.461,112.0,184.6,118.6,29805.4,BodyParts3D
+step/FJ3344_Right_sixth_rib.step,FJ3344,FMA8175,Right sixth rib,오른쪽 갈비뼈 6번,1,6,0.473,119.9,189.7,127.3,31145.2,BodyParts3D
+step/FJ3346_Right_seventh_rib.step,FJ3346,FMA8229,Right seventh rib,오른쪽 갈비뼈 7번,1,6,0.471,122.9,175.4,134.5,31696.0,BodyParts3D
+step/FJ3347_Right_eighth_rib.step,FJ3347,FMA8283,Right eighth rib,오른쪽 갈비뼈 8번,1,6,0.472,119.2,157.6,136.6,24061.5,BodyParts3D
+step/FJ3348_Right_ninth_rib.step,FJ3348,FMA8364,Right ninth rib,오른쪽 갈비뼈 9번,1,6,0.470,113.1,127.7,134.4,20980.8,BodyParts3D
+step/FJ3349_Right_radius.step,FJ3349,FMA23464,Right radius,오른쪽 노뼈,1,6,0.440,59.5,65.8,229.1,39516.3,BodyParts3D
+step/FJ3350_Right_first_metacarpal_bone.step,FJ3350,FMA24464,Right first metacarpal bone,오른쪽 손허리뼈 1번,1,4,0.485,36.8,30.4,36.3,4459.5,BodyParts3D
+step/FJ3351_Right_first_metatarsal_bone.step,FJ3351,FMA24507,Right first metatarsal bone,오른쪽 발허리뼈 1번,1,4,0.443,29.4,62.2,42.6,13776.5,BodyParts3D
+step/FJ3352_Right_second_metacarpal_bone.step,FJ3352,FMA24466,Right second metacarpal bone,오른쪽 손허리뼈 2번,1,4,0.443,30.4,25.4,67.9,6211.8,BodyParts3D
+step/FJ3353_Right_second_metatarsal_bone.step,FJ3353,FMA24509,Right second metatarsal bone,오른쪽 발허리뼈 2번,1,4,0.476,30.1,64.7,47.6,5585.4,BodyParts3D
+step/FJ3354_Right_third_metacarpal_bone.step,FJ3354,FMA24468,Right third metacarpal bone,오른쪽 손허리뼈 3번,1,4,0.479,19.6,30.5,64.6,5967.9,BodyParts3D
+step/FJ3355_Right_third_metatarsal_bone.step,FJ3355,FMA24511,Right third metatarsal bone,오른쪽 발허리뼈 3번,1,4,0.475,34.5,62.2,42.4,5842.3,BodyParts3D
+step/FJ3356_Right_fourth_metacarpal_bone.step,FJ3356,FMA24470,Right fourth metacarpal bone,오른쪽 손허리뼈 4번,1,4,0.489,12.3,26.1,60.0,3814.2,BodyParts3D
+step/FJ3357_Right_fourth_metatarsal_bone.step,FJ3357,FMA24513,Right fourth metatarsal bone,오른쪽 발허리뼈 4번,1,4,0.445,40.1,62.1,35.0,5691.9,BodyParts3D
+step/FJ3358_Right_fifth_metacarpal_bone.step,FJ3358,FMA24472,Right fifth metacarpal bone,오른쪽 손허리뼈 5번,1,4,0.295,20.1,24.1,54.9,3498.1,BodyParts3D
+step/FJ3359_Right_fifth_metatarsal_bone.step,FJ3359,FMA24515,Right fifth metatarsal bone,오른쪽 발허리뼈 5번,1,4,0.383,45.5,65.7,29.7,7870.2,BodyParts3D
+step/FJ3360_Right_calcaneus.step,FJ3360,FMA24497,Right calcaneus,오른쪽 발꿈치뼈,1,6,0.468,55.4,69.5,49.4,54079.8,BodyParts3D
+step/FJ3361_Right_capitate.step,FJ3361,FMA24446,Right capitate,오른쪽 알머리뼈,1,6,0.461,15.5,16.5,22.2,2383.0,BodyParts3D
+step/FJ3362_Right_clavicle.step,FJ3362,FMA13322,Right clavicle,오른쪽 빗장뼈,1,6,0.463,135.3,92.7,46.5,27773.3,BodyParts3D
+step/FJ3364_Right_cuboid_bone.step,FJ3364,FMA24528,Right cuboid bone,오른쪽 입방뼈,1,6,0.406,32.7,33.1,29.2,12023.0,BodyParts3D
+step/FJ3365_Right_femur.step,FJ3365,FMA24474,Right femur,오른쪽 넙다리뼈,1,6,0.445,118.6,63.1,466.5,505737.3,BodyParts3D
+step/FJ3366_Right_fibula.step,FJ3366,FMA24480,Right fibula,오른쪽 종아리뼈,1,4,0.473,35.6,29.4,383.8,56262.4,BodyParts3D
+step/FJ3367_Right_hamate.step,FJ3367,FMA24448,Right hamate,오른쪽 갈고리뼈,1,4,0.470,15.0,22.8,18.6,1889.4,BodyParts3D
+step/FJ3368_Right_humerus.step,FJ3368,FMA23130,Right humerus,오른쪽 위팔뼈,1,4,0.497,100.4,48.9,307.6,155788.1,BodyParts3D
+step/FJ3369_Right_inferior_nasal_concha.step,FJ3369,FMA54737,Right inferior nasal concha,오른쪽 아래코선반,1,4,0.470,9.8,36.4,20.1,1004.7,BodyParts3D
+step/FJ3370_Right_intermediate_cuneiform_bone.step,FJ3370,FMA24523,Right intermediate cuneiform bone,오른쪽 중간 쐐기뼈,1,6,0.463,19.6,20.1,22.4,2757.7,BodyParts3D
+step/FJ3371_Right_lacrimal_bone.step,FJ3371,FMA53645,Right lacrimal bone,오른쪽 눈물뼈,1,4,0.494,10.3,15.0,25.5,1038.3,BodyParts3D
+step/FJ3372_Sesamoid_bone_of_right_foot_1.step,FJ3372,FMA45097,Sesamoid bone of right foot 1,오른쪽 발 종자뼈 1,1,4,0.300,7.1,9.4,5.9,157.3,BodyParts3D
+step/FJ3373_Right_lateral_cuneiform_bone.step,FJ3373,FMA24525,Right lateral cuneiform bone,오른쪽 가쪽 쐐기뼈,1,6,0.468,25.5,24.0,25.5,4733.3,BodyParts3D
+step/FJ3374_Right_lunate.step,FJ3374,FMA24437,Right lunate,오른쪽 반달뼈,1,6,0.462,15.9,17.0,11.9,1310.1,BodyParts3D
+step/FJ3375_Right_maxilla.step,FJ3375,FMA53649,Right maxilla,오른쪽 위턱뼈,1,15,0.462,47.4,54.4,69.3,23386.2,BodyParts3D
+step/FJ3376_Sesamoid_bone_of_right_foot_2.step,FJ3376,FMA45097,Sesamoid bone of right foot 2,오른쪽 발 종자뼈 2,1,4,0.299,8.3,13.1,7.4,341.1,BodyParts3D
+step/FJ3377_Right_medial_cuneiform_bone.step,FJ3377,FMA24521,Right medial cuneiform bone,오른쪽 안쪽 쐐기뼈,1,6,0.467,28.4,28.6,31.3,8418.2,BodyParts3D
+step/FJ3378_Right_nasal_bone.step,FJ3378,FMA53647,Right nasal bone,오른쪽 코뼈,1,4,0.458,8.5,21.2,31.9,783.2,BodyParts3D
+step/FJ3379_Right_palatine_bone.step,FJ3379,FMA53655,Right palatine bone,오른쪽 입천장뼈,1,10,0.435,29.0,46.9,42.8,4607.0,BodyParts3D
+step/FJ3380_Right_parietal_bone.step,FJ3380,FMA52788,Right parietal bone,오른쪽 마루뼈,1,11,0.485,81.2,142.7,118.5,78496.1,BodyParts3D
+step/FJ3381_Right_patella.step,FJ3381,FMA24486,Right patella,오른쪽 무릎뼈,1,6,0.462,41.3,21.6,38.8,11915.8,BodyParts3D
+step/FJ3382_Right_pisiform.step,FJ3382,FMA24441,Right pisiform,오른쪽 콩알뼈,1,6,0.454,8.4,10.2,11.2,489.0,BodyParts3D
+step/FJ3383_Right_scaphoid.step,FJ3383,FMA24435,Right scaphoid,오른쪽 손배뼈,1,6,0.465,23.1,15.0,15.2,1646.9,BodyParts3D
+step/FJ3384_Right_scapula.step,FJ3384,FMA13395,Right scapula,오른쪽 어깨뼈,1,14,0.468,109.4,107.5,166.0,73458.7,BodyParts3D
+step/FJ3385_Right_talus.step,FJ3385,FMA24482,Right talus,오른쪽 목말뼈,1,6,0.468,41.0,57.0,34.5,31228.3,BodyParts3D
+step/FJ3386_Right_temporal_bone.step,FJ3386,FMA52738,Right temporal bone,오른쪽 관자뼈,1,10,0.481,61.3,98.4,75.8,37576.9,BodyParts3D
+step/FJ3387_Right_tibia.step,FJ3387,FMA24477,Right tibia,오른쪽 정강뼈,1,6,0.460,74.8,63.5,379.4,307612.0,BodyParts3D
+step/FJ3388_Right_trapezium.step,FJ3388,FMA24443,Right trapezium,오른쪽 큰마름뼈,1,6,0.460,16.1,16.7,19.5,1603.9,BodyParts3D
+step/FJ3389_Right_trapezoid.step,FJ3389,FMA23725,Right trapezoid,오른쪽 작은마름뼈,1,6,0.488,11.1,14.9,12.5,843.7,BodyParts3D
+step/FJ3390_Right_triquetral.step,FJ3390,FMA24439,Right triquetral,오른쪽 세모뼈,1,6,0.490,10.4,15.6,13.6,1031.8,BodyParts3D
+step/FJ3391_Right_ulna.step,FJ3391,FMA23467,Right ulna,오른쪽 자뼈,1,4,0.488,51.1,78.6,247.9,41064.6,BodyParts3D
+step/FJ3392_Right_zygomatic_bone.step,FJ3392,FMA52892,Right zygomatic bone,오른쪽 광대뼈,1,4,0.456,31.1,39.8,55.6,5899.4,BodyParts3D
+step/FJ3393_Sacrum.step,FJ3393,FMA16202,Sacrum,엉치뼈,1,48,0.446,117.7,88.5,144.2,180221.4,BodyParts3D
+step/FJ3394_Sphenoid_bone.step,FJ3394,FMA52736,Sphenoid bone,나비뼈,1,50,0.496,111.3,54.6,69.6,47666.5,BodyParts3D
+step/FJ3395_Vomer.step,FJ3395,FMA9710,Vomer,보습뼈,1,6,0.429,10.9,54.8,43.3,2347.7,BodyParts3D
+step/FMA74051_Left_incus.step,,FMA74051,Left incus,왼쪽 모루뼈,1,4,0.071,4.1,5.1,6.0,17.0,OpenEar
+step/FMA74053_Left_malleus.step,,FMA74053,Left malleus,왼쪽 망치뼈,1,6,0.025,3.6,3.1,8.1,15.6,OpenEar
+step/FMA74049_Left_stapes.step,,FMA74049,Left stapes,왼쪽 등자뼈,1,4,0.125,4.1,3.4,2.3,3.0,OpenEar
+step/FMA74050_Right_incus.step,,FMA74050,Right incus,오른쪽 모루뼈,1,4,0.071,4.1,5.1,6.0,17.0,OpenEar
+step/FMA74052_Right_malleus.step,,FMA74052,Right malleus,오른쪽 망치뼈,1,6,0.025,3.6,3.1,8.1,15.6,OpenEar
+step/FMA74048_Right_stapes.step,,FMA74048,Right stapes,오른쪽 등자뼈,1,4,0.125,4.1,3.4,2.3,3.0,OpenEar
