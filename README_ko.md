@@ -69,4 +69,4 @@
 
 출처 표시: "Human Bones as NURBS STEP Solids, CLD Inc., CC BY-SA 4.0. Based on BodyParts3D, © The Database Center for Life Science, and OpenEar (Sieber et al., 2019)."
 
-만든 곳: 주식회사 씨엘디 (CLD Inc.). DOI: _넣을 자리_
+만든 곳: 주식회사 씨엘디 (CLD Inc.). 판마다 [Zenodo](https://zenodo.org) 에 보관되고 고유 번호(DOI)를 받습니다.

@@ -69,4 +69,4 @@ The meshes were changed: we converted them into NURBS solids. The providers of t
 
 Credit line: "Human Bones as NURBS STEP Solids, CLD Inc., CC BY-SA 4.0. Based on BodyParts3D, © The Database Center for Life Science, and OpenEar (Sieber et al., 2019)."
 
-Made by CLD Inc. DOI: _to be added_
+Made by CLD Inc. Each release is archived on [Zenodo](https://zenodo.org) and gets its own DOI.
